@@ -1,9 +1,7 @@
 name: Nightly Backup & Integrity Check
 
 on:
-  schedule:
-    - cron: '0 4 * * *'  # Daily 4am UTC
-  workflow_dispatch:       # Manual trigger
+  workflow_dispatch:       # Manual trigger (nightly schedule paused by Bob, Dec 7 2026)
 
 permissions:
   contents: read

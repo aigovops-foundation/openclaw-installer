@@ -1,17 +1,15 @@
 # =============================================================================
-# Canary Batch Verify - Cryptographic hash verification (manual/weekly)
+# Canary Batch Verify - Cryptographic hash verification (manual)
 # =============================================================================
 # This is the "expensive" half of the AIGovOps audit system.
 # Runs hash verification against .canary-manifest.json only when:
 #   - Manually triggered (after a major update batch)
-#   - Weekly scheduled check (Sunday 06:00 UTC)
+#   (Weekly scheduled check paused by Bob, Dec 7 2026)
 # Updates manifest with new blessed hashes when changes are legitimate.
 # =============================================================================
 name: Canary Batch Verify
 
 on:
-  schedule:
-    - cron: '0 6 * * 0'  # Weekly Sunday 06:00 UTC
   workflow_dispatch:
     inputs:
       update_manifest:

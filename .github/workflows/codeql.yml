@@ -5,8 +5,7 @@ on:
     branches: [master]
   pull_request:
     branches: [master]
-  schedule:
-    - cron: '0 6 * * 1'  # Weekly Monday 6am UTC
+  # Weekly schedule paused by Bob, Dec 7 2026
 
 permissions:
   actions: read
