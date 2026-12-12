@@ -11,7 +11,7 @@ import {
   insertInstallLogSchema,
   insertInstallStateSchema,
 } from "@shared/schema";
-import { z } from "zod";
+import { z } from "zod/v4";
 
 // ─── Input validation constants ─────────────────────────────────────
 // Whitelist of valid host targets — prevents path traversal & invalid lookup
