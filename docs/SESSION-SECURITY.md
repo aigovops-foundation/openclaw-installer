@@ -16,7 +16,7 @@ The Express server applies the following security headers via `helmet`:
 
 | Header | Value | Purpose |
 |--------|-------|---------|
-| Content-Security-Policy | `default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' fonts.googleapis.com; font-src fonts.gstatic.com; img-src 'self' data: blob:; frame-ancestors 'self' *.perplexity.ai *.pplx.app` | Prevents XSS, clickjacking |
+| Content-Security-Policy | `default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' fonts.googleapis.com; font-src fonts.gstatic.com; img-src 'self' data: blob:; frame-ancestors 'self'` | Prevents XSS, clickjacking |
 | X-Content-Type-Options | `nosniff` | Prevents MIME sniffing |
 | X-Frame-Options | `SAMEORIGIN` | Prevents clickjacking |
 | X-XSS-Protection | `0` (disabled — CSP is the modern replacement) | — |

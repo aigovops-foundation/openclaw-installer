@@ -96,7 +96,7 @@ export function registerRoutes(server: Server, app: Express) {
         imgSrc: ["'self'", "data:", "blob:"],
         connectSrc: ["'self'"],
         frameSrc: ["'none'"],
-        frameAncestors: ["'self'", "https://*.perplexity.ai", "https://*.pplx.app"],
+        frameAncestors: ["'self'"],
       },
     },
     crossOriginEmbedderPolicy: false,

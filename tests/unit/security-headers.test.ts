@@ -189,9 +189,10 @@ describe('Helmet security middleware', () => {
     expect(routesSrc).toContain("frameSrc: [\"'none'\"]");
   });
 
-  it('CSP should allow frame ancestors from perplexity.ai', () => {
-    expect(routesSrc).toContain('frameAncestors');
-    expect(routesSrc).toContain('perplexity.ai');
+  it('CSP should allow frame ancestors from self only', () => {
+    expect(routesSrc).toContain("frameAncestors: [\"'self'\"]");
+    expect(routesSrc).not.toContain('perplexity.ai');
+    expect(routesSrc).not.toContain('pplx.app');
   });
 });
 
